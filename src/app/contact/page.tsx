@@ -1,4 +1,4 @@
-import { ArrowUpRight, CalendarDays, Mail, MapPin } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Linkedin, Mail } from "lucide-react";
 import Link from "next/link";
 
 import { CalendlyInlineWidget } from "@/components/calendly-inline-widget";
@@ -91,12 +91,17 @@ export default function ContactPage() {
               </div>
               <div className="rounded-[1.5rem] border border-white/10 bg-white/10 p-5">
                 <p className="text-xs uppercase tracking-[0.24em] text-[var(--muted)]">
-                  Location
+                  LinkedIn
                 </p>
-                <p className="mt-2 inline-flex items-center gap-2 text-lg font-medium">
-                  <MapPin className="h-4 w-4 text-[var(--accent)]" />
-                  {content.identity.location}
-                </p>
+                <Link
+                  href={content.identity.linkedinUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-2 inline-flex items-center gap-2 text-lg font-medium transition hover:text-[var(--accent)]"
+                >
+                  <Linkedin className="h-4 w-4 text-[var(--accent)]" />
+                  {content.identity.linkedinUrl.replace("https://www.", "")}
+                </Link>
               </div>
               <div className="rounded-[1.5rem] border border-white/10 bg-white/10 p-5">
                 <p className="text-xs uppercase tracking-[0.24em] text-[var(--muted)]">
