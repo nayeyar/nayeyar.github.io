@@ -370,11 +370,19 @@ export function getPortfolioContent(): PortfolioContent {
         maxTagRows: 2,
       },
       {
-        name: "Random Quote Generator",
+        name: "Codebase Knowledge Extractor",
         description:
-          "A lightweight frontend app that fetches and presents quotes through a clean interaction loop.",
-        href: "/projects/Random%20Quote%20Generator/index.html",
-        tags: ["HTML", "CSS", "JavaScript"],
+          "A Python CLI that combines deterministic Java static analysis with schema-validated LLM synthesis to produce reproducible, machine-readable codebase knowledge reports.",
+        href: "https://github.com/nayeyar/codebase-knowledge-extractor",
+        tags: [
+          "Tree-sitter",
+          "Pydantic",
+          "Structured Outputs",
+          "Map-Reduce",
+          "OpenAI / Ollama",
+          "Semantic Caching",
+        ],
+        maxTagRows: 2,
       },
       {
         name: "Portfolio Rebuild",

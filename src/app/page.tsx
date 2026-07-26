@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarDays, Github, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, CalendarDays, Github, Linkedin, Sparkles } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -74,13 +74,15 @@ export default function HomePage() {
                   </ul>
                 </div>
                 <div className="rounded-[1.5rem] border border-white/10 bg-[var(--panel-strong)] p-5">
-                  <p className="text-xs uppercase tracking-[0.24em] text-[var(--muted)]">Reach Out</p>
+                  <p className="text-xs uppercase tracking-[0.24em] text-[var(--muted)]">LinkedIn</p>
                   <Link
-                    href={`mailto:${content.identity.email}`}
+                    href={content.identity.linkedinUrl}
+                    target="_blank"
+                    rel="noreferrer"
                     className="mt-3 inline-flex items-center gap-2 text-base font-medium text-[var(--foreground)] transition hover:text-[var(--accent)]"
                   >
-                    <Mail className="h-4 w-4" />
-                    {content.identity.email}
+                    <Linkedin className="h-4 w-4" />
+                    {content.identity.linkedinUrl.replace("https://www.", "")}
                   </Link>
                 </div>
               </div>
